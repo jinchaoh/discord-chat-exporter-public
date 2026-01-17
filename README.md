@@ -18,6 +18,13 @@
     </a>
   </p>
   
+  <p>
+    <strong>Download links:</strong><br>
+    <a href="https://chromewebstore.google.com/detail/nelhngppldhijmnpickkgniepoifbpon">Chrome Web Store</a> | 
+    <a href="https://microsoftedge.microsoft.com/addons/detail/jdephdgaiemkojbojkdnhncbbdokjoao">Edge Add-ons</a> | 
+    <a href="https://addons.mozilla.org/en/firefox/addon/discord-chat-exporter/">Firefox Add-ons</a>
+  </p>
+  
   <br>
   <img src="img/screenshot.png" alt="DiscordKit Screenshot" width="100%">
   <br>
