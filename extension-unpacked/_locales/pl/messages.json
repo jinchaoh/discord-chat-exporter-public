@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "Nazwa rozszerzenia"
+  },
+  "appDesc": {
+    "message": "Eksportuj historię czatów i dzienniki Discord do formatów CSV, HTML i JSON. Zawiera linki do wszystkich filmów, obrazów i załączników.",
+    "description": "Opis rozszerzenia"
+  },
+  "home": {
+    "message": "Strona główna",
+    "description": "Element menu Strona główna"
+  },
+  "license": {
+    "message": "Licencja",
+    "description": "Element menu Licencja"
+  },
+  "help": {
+    "message": "Pomoc",
+    "description": "Element menu Pomoc"
+  },
+  "notDiscordPage": {
+    "message": "Ups, to nie jest strona kanału Discord, otwórz stronę kanału Discord, którą chcesz wyeksportować i spróbuj ponownie.",
+    "description": "Komunikat ostrzegawczy, gdy nie jesteś na stronie Discord"
+  },
+  "timeRange": {
+    "message": "Zakres czasu",
+    "description": "Etykieta zakresu czasu"
+  },
+  "startDate": {
+    "message": "Data początkowa",
+    "description": "Placeholder daty początkowej"
+  },
+  "endDate": {
+    "message": "Data końcowa",
+    "description": "Placeholder daty końcowej"
+  },
+  "fileFormat": {
+    "message": "Format pliku",
+    "description": "Etykieta formatu pliku"
+  },
+  "text": {
+    "message": "Tekst",
+    "description": "Opcja formatu tekstu"
+  },
+  "htmlDark": {
+    "message": "HTML Ciemny",
+    "description": "Opcja formatu HTML Ciemny"
+  },
+  "htmlLight": {
+    "message": "HTML Jasny",
+    "description": "Opcja formatu HTML Jasny"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "Opcja formatu CSV"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "Opcja formatu JSON"
+  },
+  "export": {
+    "message": "Eksportuj",
+    "description": "Tekst przycisku Eksportuj"
+  },
+  "freeLimitMessage": {
+    "message": "Do 200 wiadomości za darmo.",
+    "description": "Komunikat o limicie darmowym"
+  },
+  "getLicense": {
+    "message": "Uzyskaj licencję",
+    "description": "Tekst linku do uzyskania licencji"
+  },
+  "forUnlimitedExports": {
+    "message": "dla nieograniczonych eksportów.",
+    "description": "Komunikat o nieograniczonych eksportach"
+  },
+  "licenseKey": {
+    "message": "Klucz licencyjny",
+    "description": "Placeholder wprowadzania klucza licencyjnego"
+  },
+  "activate": {
+    "message": "Aktywuj",
+    "description": "Tekst przycisku Aktywuj"
+  },
+  "change": {
+    "message": "Zmień",
+    "description": "Tekst przycisku Zmień"
+  },
+  "enjoyDiscount": {
+    "message": "Skorzystaj z 50% ZNIŻKI już dziś!",
+    "description": "Komunikat o zniżce"
+  },
+  "free": {
+    "message": "Darmowy",
+    "description": "Etykieta planu darmowego"
+  },
+  "numberOfExportedLogs": {
+    "message": "Liczba wyeksportowanych logów czatu",
+    "description": "Etykieta liczby wyeksportowanych logów"
+  },
+  "unlimited": {
+    "message": "Nieograniczone",
+    "description": "Etykieta nieograniczone"
+  },
+  "exportFromChannels": {
+    "message": "Eksportuj logi czatu z kanałów",
+    "description": "Funkcja eksportu z kanałów"
+  },
+  "saveAsFormats": {
+    "message": "Zapisz jako CSV/TXT/JSON/HTML",
+    "description": "Funkcja formatów zapisu"
+  },
+  "continuedUpdates": {
+    "message": "Ciągłe darmowe aktualizacje",
+    "description": "Funkcja ciągłych aktualizacji"
+  },
+  "monthly": {
+    "message": "Miesięcznie",
+    "description": "Plan miesięczny"
+  },
+  "quarterly": {
+    "message": "Kwartalnie",
+    "description": "Plan kwartalny"
+  },
+  "yearly": {
+    "message": "Rocznie",
+    "description": "Plan roczny"
+  },
+  "perMonth": {
+    "message": "/mies.",
+    "description": "Przyrostek za miesiąc"
+  },
+  "billedMonthly": {
+    "message": "$6.99 rozliczane za 1 mies.",
+    "description": "Tekst rozliczenia miesięcznego"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 rozliczane za 3 mies.",
+    "description": "Tekst rozliczenia kwartalnego"
+  },
+  "billedYearly": {
+    "message": "$36.99 rozliczane za 12 mies.",
+    "description": "Tekst rozliczenia rocznego"
+  },
+  "getLicenseButton": {
+    "message": "Uzyskaj licencję",
+    "description": "Tekst przycisku Uzyskaj licencję"
+  },
+  "securePayment": {
+    "message": "Używamy Gumroad™️ do przetwarzania zakupów i nie przechowujemy danych Twojej karty.",
+    "description": "Komunikat o bezpiecznej płatności"
+  },
+  "howToGetStarted": {
+    "message": "Jak zacząć?",
+    "description": "Pytanie jak zacząć"
+  },
+  "getStartedStep1": {
+    "message": "1. Zainstaluj rozszerzenie.",
+    "description": "Krok 1 rozpoczęcia"
+  },
+  "getStartedStep2": {
+    "message": "2. Wejdź na dowolną stronę kanału Discord.",
+    "description": "Krok 2 rozpoczęcia"
+  },
+  "getStartedStep3": {
+    "message": "3. Kliknij ikonę rozszerzenia, wybierz daty początkową i końcową, które chcesz wyeksportować, a następnie kliknij \"Eksportuj\".",
+    "description": "Krok 3 rozpoczęcia"
+  },
+  "differencesFreeAndPro": {
+    "message": "Jakie są różnice między wersją Darmową a Pro?",
+    "description": "Pytanie o różnice między wersją Darmową a Pro"
+  },
+  "freeLimitExplanation": {
+    "message": "• Wersja darmowa może eksportować tylko do 200 logów czatu jednocześnie.",
+    "description": "Wyjaśnienie limitu darmowego"
+  },
+  "proLimitExplanation": {
+    "message": "• Posiadacze licencji mogą eksportować nieograniczoną liczbę logów czatu jednocześnie.",
+    "description": "Wyjaśnienie limitu Pro"
+  },
+  "credentialsQuestion": {
+    "message": "Czy muszę udostępniać moje dane uwierzytelniające do mediów społecznościowych?",
+    "description": "Pytanie o dane uwierzytelniające"
+  },
+  "credentialsAnswer": {
+    "message": "Nie, udostępnianie informacji logowania do mediów społecznościowych nie jest wymagane do korzystania z naszych narzędzi.",
+    "description": "Odpowiedź na pytanie o dane uwierzytelniające"
+  },
+  "howToUseLicense": {
+    "message": "Jak używać mojego klucza licencyjnego?",
+    "description": "Pytanie jak używać licencji"
+  },
+  "licenseUsageInstructions": {
+    "message": "Znajdź swój klucz licencyjny w skrzynce odbiorczej e-mail z płatnością. Przejdź do strony Licencja, wklej klucz licencyjny i kliknij przycisk 'Aktywuj'. Następnie wróć do strony głównej i eksportuj swoje czaty",
+    "description": "Instrukcje użycia licencji"
+  },
+  "upgradePromotion": {
+    "message": "Chcesz eksportować nieograniczoną liczbę logów czatu? Przejdź na wersję Pro już dziś!",
+    "description": "Tekst promocji aktualizacji"
+  },
+  "upgradeNow": {
+    "message": "Aktualizuj teraz",
+    "description": "Tekst przycisku aktualizuj teraz"
+  },
+  "poweredBy": {
+    "message": "Wspierane przez DiscordKit",
+    "description": "Tekst stopki wspierane przez"
+  },
+  "activateSuccess": {
+    "message": "Gratulacje, twoja licencja została pomyślnie aktywowana.",
+    "description": "Komunikat o pomyślnej aktywacji licencji"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/miesiąc",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/kwartał",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/rok",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Otwórz Discord",
+    "description": "Link text to open Discord"
+  }
+}

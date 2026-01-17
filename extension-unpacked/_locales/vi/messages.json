@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Xuất lịch sử trò chuyện và nhật ký Discord sang CSV, HTML và JSON. Bao gồm liên kết đến tất cả video, hình ảnh và tệp đính kèm.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "Trang chủ",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "Giấy phép",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "Trợ giúp",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "Rất tiếc, đây không phải là trang kênh Discord, vui lòng mở trang kênh Discord mà bạn muốn xuất và thử lại.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "Khoảng thời gian",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "Ngày bắt đầu",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "Ngày kết thúc",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "Định dạng tệp",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "Văn bản",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML tối",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML sáng",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "Xuất",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "Lên đến 200 tin nhắn miễn phí.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "Nhận giấy phép",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "cho xuất không giới hạn.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "Khóa giấy phép",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "Kích hoạt",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "Thay đổi",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "Tận hưởng giảm giá 50% hôm nay!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "Miễn phí",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "Số lượng nhật ký trò chuyện đã xuất",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "Không giới hạn",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "Xuất nhật ký trò chuyện từ các kênh",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "Lưu dưới dạng CSV/TXT/JSON/HTML",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "Cập nhật miễn phí liên tục",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "Hàng tháng",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "Hàng quý",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "Hàng năm",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/tháng",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99 thanh toán 1 tháng",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 thanh toán 3 tháng",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99 thanh toán 12 tháng",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "Nhận giấy phép",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "Chúng tôi sử dụng Gumroad™️ để xử lý giao dịch mua và không lưu giữ thông tin thẻ của bạn.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "Làm thế nào để bắt đầu?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. Cài đặt tiện ích mở rộng.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. Truy cập bất kỳ trang kênh Discord nào.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. Nhấp vào biểu tượng tiện ích mở rộng, chọn ngày bắt đầu và kết thúc bạn muốn xuất, sau đó nhấp vào \"Xuất\".",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "Đâu là sự khác biệt giữa Miễn phí và Pro?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• Miễn phí chỉ có thể xuất tối đa 200 nhật ký trò chuyện mỗi lần.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• Người có giấy phép có thể xuất không giới hạn nhật ký trò chuyện mỗi lần.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "Tôi có cần chia sẻ thông tin đăng nhập Mạng xã hội của mình không?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "Không, việc chia sẻ thông tin đăng nhập mạng xã hội của bạn không bắt buộc để sử dụng công cụ của chúng tôi.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "Làm thế nào để sử dụng khóa giấy phép của tôi?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "Tìm khóa giấy phép của bạn trong hộp thư thanh toán. Đi đến trang Giấy phép, dán khóa giấy phép và nhấp vào nút 'Kích hoạt'. Sau đó, quay lại trang Chủ và xuất các cuộc trò chuyện của bạn",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "Muốn xuất nhật ký trò chuyện không giới hạn? Nâng cấp lên phiên bản Pro ngay hôm nay!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "Nâng cấp ngay",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "Được hỗ trợ bởi DiscordKit",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "Chúc mừng, giấy phép của bạn đã được kích hoạt thành công.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/tháng",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/quý",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/năm",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Mở Discord",
+    "description": "Link text to open Discord"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "توسیع کا نام"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "توسیع کی تفصیل"
+  },
+  "home": {
+    "message": "ہوم",
+    "description": "ہوم مینو آئٹم"
+  },
+  "license": {
+    "message": "لائسنس",
+    "description": "لائسنس مینو آئٹم"
+  },
+  "help": {
+    "message": "مدد",
+    "description": "مدد مینو آئٹم"
+  },
+  "notDiscordPage": {
+    "message": "افسوس، یہ ڈسکارڈ چینل پیج نہیں ہے، براہ کرم وہ ڈسکارڈ چینل پیج کھولیں جسے آپ ایکسپورٹ کرنا چاہتے ہیں اور دوبارہ کوشش کریں۔",
+    "description": "ڈسکارڈ پیج پر نہ ہونے پر انتباہی پیغام"
+  },
+  "timeRange": {
+    "message": "وقت کی حد",
+    "description": "وقت کی حد لیبل"
+  },
+  "startDate": {
+    "message": "شروع کی تاریخ",
+    "description": "شروع کی تاریخ پلیس ہولڈر"
+  },
+  "endDate": {
+    "message": "اختتامی تاریخ",
+    "description": "اختتامی تاریخ پلیس ہولڈر"
+  },
+  "fileFormat": {
+    "message": "فائل فارمیٹ",
+    "description": "فائل فارمیٹ لیبل"
+  },
+  "text": {
+    "message": "ٹیکسٹ",
+    "description": "ٹیکسٹ فارمیٹ آپشن"
+  },
+  "htmlDark": {
+    "message": "HTML ڈارک",
+    "description": "HTML ڈارک فارمیٹ آپشن"
+  },
+  "htmlLight": {
+    "message": "HTML لائٹ",
+    "description": "HTML لائٹ فارمیٹ آپشن"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV فارمیٹ آپشن"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON فارمیٹ آپشن"
+  },
+  "export": {
+    "message": "ایکسپورٹ",
+    "description": "ایکسپورٹ بٹن ٹیکسٹ"
+  },
+  "freeLimitMessage": {
+    "message": "مفت میں 200 پیغامات تک۔",
+    "description": "مفت حد پیغام"
+  },
+  "getLicense": {
+    "message": "لائسنس حاصل کریں",
+    "description": "لائسنس حاصل کریں لنک ٹیکسٹ"
+  },
+  "forUnlimitedExports": {
+    "message": "لامحدود ایکسپورٹس کے لیے۔",
+    "description": "لامحدود ایکسپورٹس پیغام"
+  },
+  "licenseKey": {
+    "message": "لائسنس کی",
+    "description": "لائسنس کی ان پٹ پلیس ہولڈر"
+  },
+  "activate": {
+    "message": "فعال کریں",
+    "description": "فعال کریں بٹن ٹیکسٹ"
+  },
+  "change": {
+    "message": "تبدیل کریں",
+    "description": "تبدیل کریں بٹن ٹیکسٹ"
+  },
+  "enjoyDiscount": {
+    "message": "آج 50% چھوٹ سے لطف اندوز ہوں!",
+    "description": "چھوٹ پیغام"
+  },
+  "free": {
+    "message": "مفت",
+    "description": "مفت پلان لیبل"
+  },
+  "numberOfExportedLogs": {
+    "message": "ایکسپورٹ کیے گئے چیٹ لاگز کی تعداد",
+    "description": "ایکسپورٹ کیے گئے لاگز کی تعداد لیبل"
+  },
+  "unlimited": {
+    "message": "لامحدود",
+    "description": "لامحدود لیبل"
+  },
+  "exportFromChannels": {
+    "message": "چینلز سے چیٹ لاگز ایکسپورٹ کریں",
+    "description": "چینلز سے ایکسپورٹ فیچر"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML کے طور پر محفوظ کریں",
+    "description": "فارمیٹس کے طور پر محفوظ کریں فیچر"
+  },
+  "continuedUpdates": {
+    "message": "مسلسل مفت اپڈیٹس",
+    "description": "مسلسل اپڈیٹس فیچر"
+  },
+  "monthly": {
+    "message": "ماہانہ",
+    "description": "ماہانہ پلان"
+  },
+  "quarterly": {
+    "message": "سہ ماہی",
+    "description": "سہ ماہی پلان"
+  },
+  "yearly": {
+    "message": "سالانہ",
+    "description": "سالانہ پلان"
+  },
+  "perMonth": {
+    "message": "/ماہ",
+    "description": "فی ماہ پسوند"
+  },
+  "billedMonthly": {
+    "message": "$6.99 1 ماہ کے لیے بل کیا گیا",
+    "description": "ماہانہ بل ٹیکسٹ"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 3 ماہ کے لیے بل کیا گیا",
+    "description": "سہ ماہی بل ٹیکسٹ"
+  },
+  "billedYearly": {
+    "message": "$36.99 12 ماہ کے لیے بل کیا گیا",
+    "description": "سالانہ بل ٹیکسٹ"
+  },
+  "getLicenseButton": {
+    "message": "لائسنس حاصل کریں",
+    "description": "لائسنس حاصل کریں بٹن ٹیکسٹ"
+  },
+  "securePayment": {
+    "message": "ہم خریداری کی پروسیسنگ کے لیے Gumroad™️ استعمال کرتے ہیں اور آپ کے کارڈ کی تفصیلات نہیں رکھتے۔",
+    "description": "محفوظ ادائیگی پیغام"
+  },
+  "howToGetStarted": {
+    "message": "کیسے شروع کریں؟",
+    "description": "کیسے شروع کریں سوال"
+  },
+  "getStartedStep1": {
+    "message": "1. توسیع انسٹال کریں۔",
+    "description": "شروع کرنے کا مرحلہ 1"
+  },
+  "getStartedStep2": {
+    "message": "2. کسی بھی ڈسکارڈ چینل پیج تک رسائی حاصل کریں۔",
+    "description": "شروع کرنے کا مرحلہ 2"
+  },
+  "getStartedStep3": {
+    "message": "3. توسیع کے آئیکن پر کلک کریں، شروع اور اختتامی تاریخیں منتخب کریں جنہیں آپ ایکسپورٹ کرنا چاہتے ہیں، اور پھر \"ایکسپورٹ\" پر کلک کریں۔",
+    "description": "شروع کرنے کا مرحلہ 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "مفت اور پرو کے درمیان کیا فرق ہیں؟",
+    "description": "مفت اور پرو کے درمیان فرق سوال"
+  },
+  "freeLimitExplanation": {
+    "message": "• مفت ورژن ایک وقت میں صرف 200 چیٹ لاگز تک ایکسپورٹ کر سکتا ہے۔",
+    "description": "مفت حد وضاحت"
+  },
+  "proLimitExplanation": {
+    "message": "• لائسنس ہولڈرز ایک وقت میں لامحدود چیٹ لاگز ایکسپورٹ کر سکتے ہیں۔",
+    "description": "پرو حد وضاحت"
+  },
+  "credentialsQuestion": {
+    "message": "کیا مجھے اپنے سوشل میڈیا کریڈینشلز شیئر کرنے کی ضرورت ہے؟",
+    "description": "کریڈینشلز سوال"
+  },
+  "credentialsAnswer": {
+    "message": "نہیں، ہمارے ٹولز استعمال کرنے کے لیے آپ کی سوشل میڈیا لاگ ان معلومات کا اشتراک ضروری نہیں ہے۔",
+    "description": "کریڈینشلز جواب"
+  },
+  "howToUseLicense": {
+    "message": "میں اپنی لائسنس کی کیسے استعمال کروں؟",
+    "description": "لائسنس کیسے استعمال کریں سوال"
+  },
+  "licenseUsageInstructions": {
+    "message": "اپنی لائسنس کی اپنے ادائیگی ای میل ان باکس میں تلاش کریں۔ لائسنس پیج پر جائیں، لائسنس کی پیسٹ کریں، اور 'فعال کریں' بٹن پر کلک کریں۔ پھر، ہوم پیج پر واپس جائیں اور اپنی چیٹس ایکسپورٹ کریں",
+    "description": "لائسنس استعمال کرنے کی ہدایات"
+  },
+  "upgradePromotion": {
+    "message": "لامحدود چیٹ لاگز ایکسپورٹ کرنا چاہتے ہیں؟ آج ہی پرو ورژن میں اپگریڈ کریں!",
+    "description": "اپگریڈ پروموشن ٹیکسٹ"
+  },
+  "upgradeNow": {
+    "message": "ابھی اپگریڈ کریں",
+    "description": "ابھی اپگریڈ کریں بٹن ٹیکسٹ"
+  },
+  "poweredBy": {
+    "message": "DiscordKit کے ذریعے تقویت یافتہ",
+    "description": "فوٹر ٹیکسٹ کے ذریعے تقویت یافتہ"
+  },
+  "activateSuccess": {
+    "message": "مبارک ہو، آپ کا لائسنس کامیابی سے فعال ہو گیا ہے۔",
+    "description": "لائسنس فعال کرنے کی کامیابی کا پیغام"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/ماہانہ",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/سہ ماہی",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/سالانہ",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "ڈسکارڈ کھولیں",
+    "description": "Link text to open Discord"
+  }
+}

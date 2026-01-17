@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "ਹੋਮ",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "ਲਾਇਸੈਂਸ",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "ਮਦਦ",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "ਓਹ, ਇਹ ਡਿਸਕੋਰਡ ਚੈਨਲ ਪੇਜ ਨਹੀਂ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਹ ਡਿਸਕੋਰਡ ਚੈਨਲ ਪੇਜ ਖੋਲ੍ਹੋ ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਐਕਸਪੋਰਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "ਸਮਾਂ ਸੀਮਾ",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "ਸ਼ੁਰੂਆਤੀ ਤਾਰੀਖ",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "ਅੰਤਿਮ ਤਾਰੀਖ",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "ਫਾਈਲ ਫਾਰਮੈਟ",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "ਟੈਕਸਟ",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML ਡਾਰਕ",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML ਲਾਈਟ",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "ਐਕਸਪੋਰਟ",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "ਮੁਫ਼ਤ ਵਿੱਚ 200 ਸੁਨੇਹੇ ਤੱਕ।",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "ਲਾਇਸੈਂਸ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "ਅਸੀਮਿਤ ਐਕਸਪੋਰਟ ਲਈ।",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "ਲਾਇਸੈਂਸ ਕੁੰਜੀ",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "ਸਕਿਰਿਆ ਕਰੋ",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "ਬਦਲੋ",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "ਅੱਜ 50% ਛੂਟ ਦਾ ਆਨੰਦ ਮਾਣੋ!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "ਮੁਫ਼ਤ",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "ਐਕਸਪੋਰਟ ਕੀਤੇ ਚੈਟ ਲੌਗਸ ਦੀ ਸੰਖਿਆ",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "ਅਸੀਮਿਤ",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "ਚੈਨਲਾਂ ਤੋਂ ਚੈਟ ਲੌਗਸ ਐਕਸਪੋਰਟ ਕਰੋ",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML ਦੇ ਰੂਪ ਵਿੱਚ ਸੇਵ ਕਰੋ",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "ਲਗਾਤਾਰ ਮੁਫ਼ਤ ਅਪਡੇਟਸ",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "ਮਹੀਨਾਵਾਰ",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "ਤਿਮਾਹੀ",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "ਸਾਲਾਨਾ",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/ਮਹੀਨਾ",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99 1 ਮਹੀਨੇ ਲਈ ਬਿੱਲ ਕੀਤਾ",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 3 ਮਹੀਨਿਆਂ ਲਈ ਬਿੱਲ ਕੀਤਾ",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99 12 ਮਹੀਨਿਆਂ ਲਈ ਬਿੱਲ ਕੀਤਾ",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "ਲਾਇਸੈਂਸ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "ਅਸੀਂ ਖਰੀਦਾਰੀ ਪ੍ਰਕਿਰਿਆ ਲਈ Gumroad™️ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਾਂ ਅਤੇ ਤੁਹਾਡੇ ਕਾਰਡ ਦੇ ਵੇਰਵੇ ਨਹੀਂ ਰੱਖਦੇ।",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "ਸ਼ੁਰੂਆਤ ਕਿਵੇਂ ਕਰੀਏ?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. ਐਕਸਟੈਂਸ਼ਨ ਇੰਸਟਾਲ ਕਰੋ।",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. ਕਿਸੇ ਵੀ ਡਿਸਕੋਰਡ ਚੈਨਲ ਪੇਜ 'ਤੇ ਜਾਓ।",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. ਐਕਸਟੈਂਸ਼ਨ ਆਈਕਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ, ਉਹ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਅੰਤਿਮ ਤਾਰੀਖਾਂ ਚੁਣੋ ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਐਕਸਪੋਰਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ, ਅਤੇ ਫਿਰ \"ਐਕਸਪੋਰਟ\" 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "ਮੁਫ਼ਤ ਅਤੇ ਪ੍ਰੋ ਵਿੱਚ ਕੀ ਅੰਤਰ ਹਨ?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• ਮੁਫ਼ਤ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਿਰਫ਼ 200 ਚੈਟ ਲੌਗਸ ਤੱਕ ਹੀ ਐਕਸਪੋਰਟ ਕਰ ਸਕਦਾ ਹੈ।",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• ਲਾਇਸੈਂਸ ਧਾਰਕ ਇੱਕ ਵਾਰ ਵਿੱਚ ਅਸੀਮਿਤ ਚੈਟ ਲੌਗਸ ਐਕਸਪੋਰਟ ਕਰ ਸਕਦੇ ਹਨ।",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "ਕੀ ਮੈਨੂੰ ਆਪਣੇ ਸੋਸ਼ਲ ਮੀਡੀਆ ਕ੍ਰੈਡੈਂਸ਼ੀਅਲ ਸਾਂਝੇ ਕਰਨ ਦੀ ਲੋੜ ਹੈ?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "ਨਹੀਂ, ਸਾਡੇ ਟੂਲਸ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਤੁਹਾਡੀ ਸੋਸ਼ਲ ਮੀਡੀਆ ਲੌਗਇਨ ਜਾਣਕਾਰੀ ਸਾਂਝੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "ਮੈਂ ਆਪਣੀ ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਿਵੇਂ ਕਰਾਂ?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "ਆਪਣੇ ਭੁਗਤਾਨ ਈਮੇਲ ਇਨਬਾਕਸ ਵਿੱਚ ਆਪਣੀ ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਲੱਭੋ। ਲਾਇਸੈਂਸ ਪੇਜ 'ਤੇ ਜਾਓ, ਲਾਇਸੈਂਸ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ, ਅਤੇ 'ਸਕਿਰਿਆ ਕਰੋ' ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ। ਫਿਰ, ਹੋਮ ਪੇਜ 'ਤੇ ਵਾਪਸ ਜਾਓ ਅਤੇ ਆਪਣੀਆਂ ਚੈਟਾਂ ਐਕਸਪੋਰਟ ਕਰੋ",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "ਅਸੀਮਿਤ ਚੈਟ ਲੌਗਸ ਐਕਸਪੋਰਟ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ? ਅੱਜ ਹੀ ਪ੍ਰੋ ਵਰਜਨ 'ਤੇ ਅਪਗ੍ਰੇਡ ਕਰੋ!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "ਹੁਣੇ ਅਪਗ੍ਰੇਡ ਕਰੋ",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "DiscordKit ਦੁਆਰਾ ਸੰਚਾਲਿਤ",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "ਵਧਾਈਆਂ, ਤੁਹਾਡਾ ਲਾਇਸੈਂਸ ਸਫਲਤਾਪੂਰਵਕ ਸਕਿਰਿਆ ਹੋ ਗਿਆ ਹੈ।",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/ਮਹੀਨਾ",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/ਤਿਮਾਹੀ",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/ਸਾਲਾਨਾ",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "ਡਿਸਕੋਰਡ ਖੋਲ੍ਹੋ",
+    "description": "Link text to open Discord"
+  }
+}

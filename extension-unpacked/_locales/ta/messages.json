@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "முகப்பு",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "உரிமம்",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "உதவி",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "அடடா, இது டிஸ்கார்ட் சேனல் பக்கம் அல்ல, நீங்கள் ஏற்றுமதி செய்ய விரும்பும் டிஸ்கார்ட் சேனல் பக்கத்தைத் திறந்து மீண்டும் முயற்சிக்கவும்.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "கால வரம்பு",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "தொடக்க தேதி",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "முடிவு தேதி",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "கோப்பு வடிவம்",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "உரை",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML இருண்ட",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML ஒளி",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "ஏற்றுமதி",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "இலவசமாக 200 செய்திகள் வரை.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "உரிமம் பெறுக",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "வரம்பற்ற ஏற்றுமதிகளுக்கு.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "உரிம விசை",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "செயல்படுத்து",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "மாற்று",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "இன்று 50% தள்ளுபடியைப் பெறுங்கள்!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "இலவசம்",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "ஏற்றுமதி செய்யப்பட்ட அரட்டை பதிவுகளின் எண்ணிக்கை",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "வரம்பற்ற",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "சேனல்களில் இருந்து அரட்டை பதிவுகளை ஏற்றுமதி செய்யுங்கள்",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML ஆக சேமிக்கவும்",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "தொடர்ச்சியான இலவச புதுப்பிப்புகள்",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "மாதாந்திர",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "காலாண்டு",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "வருடாந்திர",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/மாதம்",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99 1 மாதத்திற்கு கட்டணம்",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 3 மாதங்களுக்கு கட்டணம்",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99 12 மாதங்களுக்கு கட்டணம்",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "உரிமம் பெறுக",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "கொள்முதல்களை செயலாக்க நாங்கள் Gumroad™️ ஐப் பயன்படுத்துகிறோம் மற்றும் உங்கள் அட்டை விவரங்களை வைத்திருக்கவில்லை.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "எப்படி தொடங்குவது?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. நீட்டிப்பை நிறுவவும்.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. எந்த டிஸ்கார்ட் சேனல் பக்கத்தையும் அணுகவும்.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. நீட்டிப்பு ஐகானைக் கிளிக் செய்து, நீங்கள் ஏற்றுமதி செய்ய விரும்பும் தொடக்க மற்றும் முடிவு தேதிகளைத் தேர்ந்தெடுத்து, பின்னர் \"ஏற்றுமதி\" என்பதைக் கிளிக் செய்யவும்.",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "இலவசம் மற்றும் புரோவிற்கு இடையே உள்ள வேறுபாடுகள் என்ன?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• இலவசம் ஒரு முறையில் 200 அரட்டை பதிவுகள் வரை மட்டுமே ஏற்றுமதி செய்ய முடியும்.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• உரிமம் வைத்திருப்பவர்கள் ஒரு முறையில் வரம்பற்ற அரட்டை பதிவுகளை ஏற்றுமதி செய்ய முடியும்.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "நான் எனது சமூக ஊடக சான்றுகளைப் பகிர வேண்டுமா?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "இல்லை, எங்கள் கருவிகளைப் பயன்படுத்த உங்கள் சமூக ஊடக உள்நுழைவுத் தகவலைப் பகிர்வது தேவையில்லை.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "எனது உரிம விசையை எவ்வாறு பயன்படுத்துவது?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "உங்கள் கட்டண மின்னஞ்சல் இன்பாக்ஸில் உங்கள் உரிம விசையைக் கண்டறியவும். உரிமப் பக்கத்திற்குச் சென்று, உரிம விசையை ஒட்டி, 'செயல்படுத்து' பொத்தானைக் கிளிக் செய்யவும். பின்னர், முகப்புப் பக்கத்திற்குத் திரும்பி உங்கள் அரட்டைகளை ஏற்றுமதி செய்யவும்",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "வரம்பற்ற அரட்டை பதிவுகளை ஏற்றுமதி செய்ய விரும்புகிறீர்களா? இன்றே புரோ பதிப்பிற்கு மேம்படுத்தவும்!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "இப்போது மேம்படுத்து",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "DiscordKit ஆல் இயக்கப்படுகிறது",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "வாழ்த்துக்கள், உங்கள் உரிமம் வெற்றிகரமாக செயல்படுத்தப்பட்டது.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/மாதம்",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/காலாண்டு",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/ஆண்டு",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "டிஸ்கார்ட் திற",
+    "description": "Link text to open Discord"
+  }
+}

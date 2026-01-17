@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "హోమ్",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "లైసెన్స్",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "సహాయం",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "అయ్యో, ఇది డిస్కార్డ్ ఛానెల్ పేజీ కాదు, దయచేసి మీరు ఎక్స్‌పోర్ట్ చేయాలనుకుంటున్న డిస్కార్డ్ ఛానెల్ పేజీని తెరిచి మళ్లీ ప్రయత్నించండి.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "సమయ పరిధి",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "ప్రారంభ తేదీ",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "ముగింపు తేదీ",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "ఫైల్ ఫార్మాట్",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "టెక్స్ట్",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML డార్క్",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML లైట్",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "ఎక్స్‌పోర్ట్",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "ఉచితంగా 200 సందేశాల వరకు.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "లైసెన్స్ పొందండి",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "అపరిమిత ఎక్స్‌పోర్ట్‌ల కోసం.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "లైసెన్స్ కీ",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "యాక్టివేట్ చేయండి",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "మార్చండి",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "ఈరోజు 50% తగ్గింపును పొందండి!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "ఉచితం",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "ఎక్స్‌పోర్ట్ చేయబడిన చాట్ లాగ్‌ల సంఖ్య",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "అపరిమితం",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "ఛానెల్‌ల నుండి చాట్ లాగ్‌లను ఎక్స్‌పోర్ట్ చేయండి",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML గా సేవ్ చేయండి",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "నిరంతర ఉచిత అప్‌డేట్‌లు",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "నెలవారీ",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "త్రైమాసికం",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "వార్షిక",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/నెల",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99/నెల",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3నెలలు",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99/సంవత్సరం",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "లైసెన్స్ పొందండి",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "మేము కొనుగోళ్లను ప్రాసెస్ చేయడానికి Gumroad™️ని ఉపయోగిస్తాము మరియు మీ కార్డు వివరాలను నిల్వ చేయము.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "ఎలా ప్రారంభించాలి?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. ఎక్స్‌టెన్షన్‌ని ఇన్‌స్టాల్ చేయండి.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. ఏదైనా డిస్కార్డ్ ఛానెల్ పేజీని యాక్సెస్ చేయండి.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. ఎక్స్‌టెన్షన్ ఐకాన్‌పై క్లిక్ చేయండి, మీరు ఎక్స్‌పోర్ట్ చేయాలనుకుంటున్న ప్రారంభ మరియు ముగింపు తేదీలను ఎంచుకొని, ఆపై \"ఎక్స్‌పోర్ట్\"పై క్లిక్ చేయండి.",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "ఉచిత మరియు ప్రో మధ్య తేడాలు ఏమిటి?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• ఉచిత వెర్షన్ ఒక్కసారికి 200 చాట్ లాగ్‌ల వరకు మాత్రమే ఎక్స్‌పోర్ట్ చేయగలదు.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• లైసెన్స్ హోల్డర్లు ఒక్కసారికి అపరిమిత చాట్ లాగ్‌లను ఎక్స్‌పోర్ట్ చేయగలరు.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "నేను నా సోషల్ మీడియా క్రెడెన్షియల్స్ షేర్ చేయాలా?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "లేదు, మా టూల్స్‌ని ఉపయోగించడానికి మీ సోషల్ మీడియా లాగిన్ సమాచారాన్ని షేర్ చేయవలసిన అవసరం లేదు.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "నా లైసెన్స్ కీని ఎలా ఉపయోగించాలి?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "మీ చెల్లింపు ఇమెయిల్ ఇన్‌బాక్స్‌లో మీ లైసెన్స్ కీని కనుగొనండి. లైసెన్స్ పేజీకి వెళ్లి, లైసెన్స్ కీని పేస్ట్ చేసి, 'యాక్టివేట్' బటన్‌పై క్లిక్ చేయండి. ఆపై, హోమ్ పేజీకి తిరిగి వెళ్లి మీ చాట్‌లను ఎక్స్‌పోర్ట్ చేయండి",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "అపరిమిత చాట్ లాగ్‌లను ఎక్స్‌పోర్ట్ చేయాలనుకుంటున్నారా? ఈరోజే ప్రో వెర్షన్‌కు అప్‌గ్రేడ్ చేయండి!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "ఇప్పుడే అప్‌గ్రేడ్ చేయండి",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "DiscordKit ద్వారా ఆధారితం",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "అభినందనలు, మీ లైసెన్స్ విజయవంతంగా యాక్టివేట్ అయింది.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/నెల",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/త్రైమాసికం",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/సంవత్సరం",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "డిస్కార్డ్ తెరవండి",
+    "description": "Link text to open Discord"
+  }
+}

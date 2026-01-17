@@ -1,0 +1,63 @@
+{
+  "../../../../../../@crx/manifest": {
+    "file": "assets/chunk-BeAPDIPc.js",
+    "name": "crx-manifest.js",
+    "src": "../../../../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_chunk-BbhaepwV.js": {
+    "file": "assets/chunk-BbhaepwV.js",
+    "name": "runtime-dom.esm-bundler"
+  },
+  "_index.ts-loader-BqwRoOSm.js": {
+    "file": "assets/index.ts-loader-BqwRoOSm.js",
+    "src": "_index.ts-loader-BqwRoOSm.js"
+  },
+  "options.html": {
+    "file": "assets/chunk-r4yvMl-o.js",
+    "name": "options.html",
+    "src": "options.html",
+    "isEntry": true,
+    "imports": [
+      "_chunk-BbhaepwV.js",
+      "src/polyfill.ts"
+    ],
+    "css": [
+      "assets/options-tZEY-9EM.css"
+    ]
+  },
+  "popup.html": {
+    "file": "assets/chunk-D0HMWjxG.js",
+    "name": "popup.html",
+    "src": "popup.html",
+    "isEntry": true,
+    "imports": [
+      "_chunk-BbhaepwV.js",
+      "src/polyfill.ts"
+    ],
+    "css": [
+      "assets/popup-BO_DWKyp.css"
+    ]
+  },
+  "src/background/index.ts": {
+    "file": "assets/chunk-CVxFohlv.js",
+    "name": "index.ts",
+    "src": "src/background/index.ts",
+    "isEntry": true,
+    "imports": [
+      "src/polyfill.ts"
+    ]
+  },
+  "src/content/index.ts": {
+    "file": "assets/chunk-D45aZnHT.js",
+    "name": "index.ts",
+    "src": "src/content/index.ts",
+    "isEntry": true
+  },
+  "src/polyfill.ts": {
+    "file": "assets/polyfill-ycO5PN-9.js",
+    "name": "polyfill",
+    "src": "src/polyfill.ts",
+    "isEntry": true
+  }
+}

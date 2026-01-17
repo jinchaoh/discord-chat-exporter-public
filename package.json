@@ -1,0 +1,20 @@
+{
+  "name": "discord-chat-exporter-public",
+  "version": "2.0.4",
+  "description": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+  "scripts": {
+    "install-help": "cat README.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/你的用户名/discord-chat-exporter.git"
+  },
+  "keywords": [
+    "discord",
+    "backup",
+    "exporter",
+    "chat-history",
+    "discord-tool"
+  ],
+  "license": "MIT"
+}

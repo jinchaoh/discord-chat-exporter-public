@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "Beranda",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "Lisensi",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "Bantuan",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "Waduh, iki dudu kaca saluran Discord, mangga mbukak kaca saluran Discord sing pengin sampeyan ekspor lan coba maneh.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "Jangka Wektu",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "Tanggal mulai",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "Tanggal rampung",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "Format Berkas",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "Teks",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML Peteng",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML Padhang",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "Ekspor",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "Nganti 200 pesen kanthi gratis.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "Entuk lisensi",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "kanggo ekspor tanpa watesan.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "Kunci Lisensi",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "Aktifake",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "Ganti",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "Nikmati diskon 50% dina iki!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "Gratis",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "Jumlah log obrolan sing diekspor",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "Tanpa watesan",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "Ekspor log obrolan saka saluran",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "Simpen minangka CSV/TXT/JSON/HTML",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "Update gratis sing terus-terusan",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "Saben wulan",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "Saben triwulan",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "Saben taun",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/wulan",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99 ditagih 1 wulan",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 ditagih 3 wulan",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99 ditagih 12 wulan",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "Entuk Lisensi",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "Kita nggunakake Gumroad™️ kanggo mproses tuku lan ora nyimpen rincian kartu sampeyan.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "Kepiye carane miwiti?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. Instal ekstensi.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. Akses kaca saluran Discord.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. Klik ikon ekstensi, pilih tanggal wiwit lan pungkasan sing pengin sampeyan ekspor, banjur klik \"Ekspor\".",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "Apa bedane antarane Gratis lan Pro?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• Gratis mung bisa ngekspor nganti 200 log obrolan saben wektu.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• Pemegang lisensi bisa ngekspor log obrolan tanpa watesan saben wektu.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "Apa aku kudu mbagi kredensial Media Sosial?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "Ora, mbagi informasi login media sosial sampeyan ora dibutuhake kanggo nggunakake alat kita.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "Kepiye carane nggunakake kunci lisensi?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "Temokake kunci lisensi ing kotak masuk email pembayaran. Bukak kaca Lisensi, tempelake kunci lisensi, lan klik tombol 'Aktifake'. Banjur, bali menyang kaca Beranda lan ekspor obrolan sampeyan",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "Pengin ngekspor log obrolan tanpa watesan? Upgrade menyang versi Pro dina iki!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "Upgrade Saiki",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "Didukung dening DiscordKit",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "Selamat, lisensi sampeyan wis aktif.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/sasi",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/triwulan",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/taunan",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Bukak Discord",
+    "description": "Link text to open Discord"
+  }
+}

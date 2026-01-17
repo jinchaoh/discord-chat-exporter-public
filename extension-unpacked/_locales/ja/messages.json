@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "拡張機能の名前"
+  },
+  "appDesc": {
+    "message": "Discordのチャット履歴とログをCSV、HTML、JSONにエクスポートします。すべての動画、画像、添付ファイルへのリンクが含まれています。",
+    "description": "拡張機能の説明"
+  },
+  "home": {
+    "message": "ホーム",
+    "description": "ホームメニュー項目"
+  },
+  "license": {
+    "message": "ライセンス",
+    "description": "ライセンスメニュー項目"
+  },
+  "help": {
+    "message": "ヘルプ",
+    "description": "ヘルプメニュー項目"
+  },
+  "notDiscordPage": {
+    "message": "申し訳ありませんが、これはDiscordチャンネルページではありません。エクスポートしたいDiscordチャンネルページを開いて再試行してください。",
+    "description": "Discordページではない場合の警告メッセージ"
+  },
+  "timeRange": {
+    "message": "時間範囲",
+    "description": "時間範囲ラベル"
+  },
+  "startDate": {
+    "message": "開始日",
+    "description": "開始日プレースホルダー"
+  },
+  "endDate": {
+    "message": "終了日",
+    "description": "終了日プレースホルダー"
+  },
+  "fileFormat": {
+    "message": "ファイル形式",
+    "description": "ファイル形式ラベル"
+  },
+  "text": {
+    "message": "テキスト",
+    "description": "テキスト形式オプション"
+  },
+  "htmlDark": {
+    "message": "HTMLダーク",
+    "description": "HTMLダーク形式オプション"
+  },
+  "htmlLight": {
+    "message": "HTMLライト",
+    "description": "HTMLライト形式オプション"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV形式オプション"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON形式オプション"
+  },
+  "export": {
+    "message": "エクスポート",
+    "description": "エクスポートボタンテキスト"
+  },
+  "freeLimitMessage": {
+    "message": "無料版では最大200メッセージまでエクスポート可能。",
+    "description": "無料版の制限メッセージ"
+  },
+  "getLicense": {
+    "message": "ライセンスを取得",
+    "description": "ライセンス取得リンクテキスト"
+  },
+  "forUnlimitedExports": {
+    "message": "無制限エクスポートのために。",
+    "description": "無制限エクスポートメッセージ"
+  },
+  "licenseKey": {
+    "message": "ライセンスキー",
+    "description": "ライセンスキー入力プレースホルダー"
+  },
+  "activate": {
+    "message": "有効化",
+    "description": "有効化ボタンテキスト"
+  },
+  "change": {
+    "message": "変更",
+    "description": "変更ボタンテキスト"
+  },
+  "enjoyDiscount": {
+    "message": "今日は50%オフをお楽しみください！",
+    "description": "割引メッセージ"
+  },
+  "free": {
+    "message": "無料",
+    "description": "無料プランラベル"
+  },
+  "numberOfExportedLogs": {
+    "message": "エクスポートされるチャットログの数",
+    "description": "エクスポートされるログ数のラベル"
+  },
+  "unlimited": {
+    "message": "無制限",
+    "description": "無制限ラベル"
+  },
+  "exportFromChannels": {
+    "message": "チャンネルからチャットログをエクスポート",
+    "description": "チャンネルからエクスポート機能"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTMLとして保存",
+    "description": "保存形式機能"
+  },
+  "continuedUpdates": {
+    "message": "継続的な無料アップデート",
+    "description": "継続的なアップデート機能"
+  },
+  "monthly": {
+    "message": "月額",
+    "description": "月額プラン"
+  },
+  "quarterly": {
+    "message": "四半期",
+    "description": "四半期プラン"
+  },
+  "yearly": {
+    "message": "年額",
+    "description": "年額プラン"
+  },
+  "perMonth": {
+    "message": "/月",
+    "description": "月あたりの接尾辞"
+  },
+  "billedMonthly": {
+    "message": "$6.99/月",
+    "description": "月額請求テキスト"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3ヶ月",
+    "description": "四半期請求テキスト"
+  },
+  "billedYearly": {
+    "message": "$36.99/年",
+    "description": "年額請求テキスト"
+  },
+  "getLicenseButton": {
+    "message": "ライセンスを取得",
+    "description": "ライセンス取得ボタンテキスト"
+  },
+  "securePayment": {
+    "message": "購入処理にはGumroad™️を使用しており、カード情報は保存しません。",
+    "description": "安全な支払いメッセージ"
+  },
+  "howToGetStarted": {
+    "message": "使い方は？",
+    "description": "使い方の質問"
+  },
+  "getStartedStep1": {
+    "message": "1. 拡張機能をインストールします。",
+    "description": "使い方ステップ1"
+  },
+  "getStartedStep2": {
+    "message": "2. Discordチャンネルページにアクセスします。",
+    "description": "使い方ステップ2"
+  },
+  "getStartedStep3": {
+    "message": "3. 拡張機能アイコンをクリックし、エクスポートしたい開始日と終了日を選択して、\"エクスポート\"をクリックします。",
+    "description": "使い方ステップ3"
+  },
+  "differencesFreeAndPro": {
+    "message": "無料版とプロ版の違いは何ですか？",
+    "description": "無料版とプロ版の違いの質問"
+  },
+  "freeLimitExplanation": {
+    "message": "• 無料版は一度に最大200件のチャットログしかエクスポートできません。",
+    "description": "無料版の制限説明"
+  },
+  "proLimitExplanation": {
+    "message": "• ライセンス所有者は一度に無制限のチャットログをエクスポートできます。",
+    "description": "プロ版の制限説明"
+  },
+  "credentialsQuestion": {
+    "message": "ソーシャルメディアの認証情報を共有する必要がありますか？",
+    "description": "認証情報の質問"
+  },
+  "credentialsAnswer": {
+    "message": "いいえ、当ツールを使用するためにソーシャルメディアのログイン情報を共有する必要はありません。",
+    "description": "認証情報の回答"
+  },
+  "howToUseLicense": {
+    "message": "ライセンスキーの使い方は？",
+    "description": "ライセンスの使い方の質問"
+  },
+  "licenseUsageInstructions": {
+    "message": "支払い確認メールの受信箱でライセンスキーを見つけてください。ライセンスページに移動し、ライセンスキーを貼り付けて、'有効化'ボタンをクリックします。その後、ホームページに戻ってチャットをエクスポートしてください。",
+    "description": "ライセンス使用手順"
+  },
+  "upgradePromotion": {
+    "message": "無制限のチャットログをエクスポートしたいですか？今すぐプロ版にアップグレードしましょう！",
+    "description": "アップグレードプロモーションテキスト"
+  },
+  "upgradeNow": {
+    "message": "今すぐアップグレード",
+    "description": "今すぐアップグレードボタンテキスト"
+  },
+  "poweredBy": {
+    "message": "DiscordKitによる提供",
+    "description": "提供元フッターテキスト"
+  },
+  "activateSuccess": {
+    "message": "おめでとうございます、ライセンスが正常に有効化されました。",
+    "description": "ライセンス有効化成功メッセージ"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/月",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/四半期",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/年",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Discordを開く",
+    "description": "Link text to open Discord"
+  }
+}

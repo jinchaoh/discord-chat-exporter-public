@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "扩展名称"
+  },
+  "appDesc": {
+    "message": "将 Discord 聊天记录和日志导出为 CSV、HTML 和 JSON。包含所有视频、图片和附件的链接。",
+    "description": "扩展描述"
+  },
+  "home": {
+    "message": "首页",
+    "description": "首页菜单项"
+  },
+  "license": {
+    "message": "许可证",
+    "description": "许可证菜单项"
+  },
+  "help": {
+    "message": "帮助",
+    "description": "帮助菜单项"
+  },
+  "notDiscordPage": {
+    "message": "抱歉，这不是 Discord 频道页面，请打开 Discord 频道页面以导出。",
+    "description": "不在Discord页面时的警告信息"
+  },
+  "openDiscord": {
+    "message": "打开 Discord",
+    "description": "打开 Discord 的链接文本"
+  },
+  "timeRange": {
+    "message": "时间范围",
+    "description": "时间范围标签"
+  },
+  "startDate": {
+    "message": "开始日期",
+    "description": "开始日期占位符"
+  },
+  "endDate": {
+    "message": "结束日期",
+    "description": "结束日期占位符"
+  },
+  "fileFormat": {
+    "message": "文件格式",
+    "description": "文件格式标签"
+  },
+  "text": {
+    "message": "文本",
+    "description": "文本格式选项"
+  },
+  "htmlDark": {
+    "message": "HTML暗色",
+    "description": "HTML暗色格式选项"
+  },
+  "htmlLight": {
+    "message": "HTML亮色",
+    "description": "HTML亮色格式选项"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV格式选项"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON格式选项"
+  },
+  "export": {
+    "message": "导出",
+    "description": "导出按钮文本"
+  },
+  "freeLimitMessage": {
+    "message": "免费版最多导出200条消息。",
+    "description": "免费版限制信息"
+  },
+  "getLicense": {
+    "message": "获取许可证",
+    "description": "获取许可证链接文本"
+  },
+  "forUnlimitedExports": {
+    "message": "以获得无限导出。",
+    "description": "无限导出信息"
+  },
+  "licenseKey": {
+    "message": "许可证密钥",
+    "description": "许可证密钥输入占位符"
+  },
+  "activate": {
+    "message": "激活",
+    "description": "激活按钮文本"
+  },
+  "change": {
+    "message": "更改",
+    "description": "更改按钮文本"
+  },
+  "enjoyDiscount": {
+    "message": "今日享受5折优惠！",
+    "description": "折扣信息"
+  },
+  "free": {
+    "message": "免费版",
+    "description": "免费计划标签"
+  },
+  "numberOfExportedLogs": {
+    "message": "导出的聊天记录数量",
+    "description": "导出记录数量标签"
+  },
+  "unlimited": {
+    "message": "无限",
+    "description": "无限标签"
+  },
+  "exportFromChannels": {
+    "message": "从频道导出聊天记录",
+    "description": "从频道导出功能"
+  },
+  "saveAsFormats": {
+    "message": "保存为CSV/TXT/JSON/HTML",
+    "description": "保存格式功能"
+  },
+  "continuedUpdates": {
+    "message": "持续免费更新",
+    "description": "持续更新功能"
+  },
+  "monthly": {
+    "message": "月付",
+    "description": "月付计划"
+  },
+  "quarterly": {
+    "message": "季付",
+    "description": "季付计划"
+  },
+  "yearly": {
+    "message": "年付",
+    "description": "年付计划"
+  },
+  "perMonth": {
+    "message": "/月",
+    "description": "每月后缀"
+  },
+  "billedMonthly": {
+    "message": "$6.99/月",
+    "description": "按月计费文本"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/季",
+    "description": "按季度计费文本"
+  },
+  "billedYearly": {
+    "message": "$36.99/年",
+    "description": "按年计费文本"
+  },
+  "getLicenseButton": {
+    "message": "获取许可证",
+    "description": "获取许可证按钮文本"
+  },
+  "securePayment": {
+    "message": "我们使用Gumroad™️处理购买并且不会保存您的卡详情。",
+    "description": "安全支付信息"
+  },
+  "howToGetStarted": {
+    "message": "如何开始使用？",
+    "description": "如何开始使用问题"
+  },
+  "getStartedStep1": {
+    "message": "1. 安装扩展。",
+    "description": "开始使用步骤1"
+  },
+  "getStartedStep2": {
+    "message": "2. 访问任何Discord频道页面。",
+    "description": "开始使用步骤2"
+  },
+  "getStartedStep3": {
+    "message": "3. 点击扩展图标，选择您要导出的开始和结束日期，然后点击\"导出\"。",
+    "description": "开始使用步骤3"
+  },
+  "differencesFreeAndPro": {
+    "message": "免费版和专业版有什么区别？",
+    "description": "免费版和专业版区别问题"
+  },
+  "freeLimitExplanation": {
+    "message": "• 免费版一次只能导出最多200条聊天记录。",
+    "description": "免费版限制说明"
+  },
+  "proLimitExplanation": {
+    "message": "• 许可证持有者可以一次导出无限量的聊天记录。",
+    "description": "专业版限制说明"
+  },
+  "credentialsQuestion": {
+    "message": "我需要分享我的社交媒体凭证吗？",
+    "description": "凭证问题"
+  },
+  "credentialsAnswer": {
+    "message": "不，使用我们的工具不需要分享您的社交媒体登录信息。",
+    "description": "凭证回答"
+  },
+  "howToUseLicense": {
+    "message": "如何使用我的许可证密钥？",
+    "description": "如何使用许可证问题"
+  },
+  "licenseUsageInstructions": {
+    "message": "在您的付款邮箱中找到许可证密钥。转到许可证页面，粘贴许可证密钥，然后点击'激活'按钮。然后，返回首页并导出您的聊天记录。",
+    "description": "许可证使用说明"
+  },
+  "upgradePromotion": {
+    "message": "想要导出无限聊天记录？今天就升级到专业版！",
+    "description": "升级促销文本"
+  },
+  "upgradeNow": {
+    "message": "立即升级",
+    "description": "立即升级按钮文本"
+  },
+  "poweredBy": {
+    "message": "由DiscordKit提供支持",
+    "description": "页脚文本"
+  },
+  "activateSuccess": {
+    "message": "恭喜，您的许可证激活成功。",
+    "description": "许可证激活成功信息"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/月",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/季度",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/年",
+    "description": "Yearly price display"
+  }
+}

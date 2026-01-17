@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "擴充功能名稱"
+  },
+  "appDesc": {
+    "message": "將 Discord 聊天記錄和日誌導出為 CSV、HTML 和 JSON。包含所有影片、圖片和附件的連結。",
+    "description": "擴充功能描述"
+  },
+  "home": {
+    "message": "首頁",
+    "description": "首頁選單項目"
+  },
+  "license": {
+    "message": "授權",
+    "description": "授權選單項目"
+  },
+  "help": {
+    "message": "幫助",
+    "description": "幫助選單項目"
+  },
+  "notDiscordPage": {
+    "message": "抱歉，這不是 Discord 頻道頁面，請打開 Discord 頻道頁面以匯出。",
+    "description": "不在 Discord 頁面時的警告訊息"
+  },
+  "openDiscord": {
+    "message": "打開 Discord",
+    "description": "打開 Discord 的連結文字"
+  },
+  "timeRange": {
+    "message": "時間範圍",
+    "description": "時間範圍標籤"
+  },
+  "startDate": {
+    "message": "開始日期",
+    "description": "開始日期預留位置"
+  },
+  "endDate": {
+    "message": "結束日期",
+    "description": "結束日期預留位置"
+  },
+  "fileFormat": {
+    "message": "檔案格式",
+    "description": "檔案格式標籤"
+  },
+  "text": {
+    "message": "文字",
+    "description": "文字格式選項"
+  },
+  "htmlDark": {
+    "message": "HTML 暗色",
+    "description": "HTML 暗色格式選項"
+  },
+  "htmlLight": {
+    "message": "HTML 亮色",
+    "description": "HTML 亮色格式選項"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV 格式選項"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON 格式選項"
+  },
+  "export": {
+    "message": "匯出",
+    "description": "匯出按鈕文字"
+  },
+  "freeLimitMessage": {
+    "message": "免費版最多匯出 200 條訊息。",
+    "description": "免費版限制訊息"
+  },
+  "getLicense": {
+    "message": "獲取授權",
+    "description": "獲取授權連結文字"
+  },
+  "forUnlimitedExports": {
+    "message": "以獲得無限匯出。",
+    "description": "無限匯出訊息"
+  },
+  "licenseKey": {
+    "message": "授權金鑰",
+    "description": "授權金鑰輸入預留位置"
+  },
+  "activate": {
+    "message": "啟用",
+    "description": "啟用按鈕文字"
+  },
+  "change": {
+    "message": "變更",
+    "description": "變更按鈕文字"
+  },
+  "enjoyDiscount": {
+    "message": "今日享受 5 折優惠！",
+    "description": "折扣訊息"
+  },
+  "free": {
+    "message": "免費版",
+    "description": "免費計劃標籤"
+  },
+  "numberOfExportedLogs": {
+    "message": "匯出的聊天記錄數量",
+    "description": "匯出記錄數量標籤"
+  },
+  "unlimited": {
+    "message": "無限",
+    "description": "無限標籤"
+  },
+  "exportFromChannels": {
+    "message": "從頻道匯出聊天記錄",
+    "description": "從頻道匯出功能"
+  },
+  "saveAsFormats": {
+    "message": "儲存為 CSV/TXT/JSON/HTML",
+    "description": "儲存格式功能"
+  },
+  "continuedUpdates": {
+    "message": "持續免費更新",
+    "description": "持續更新功能"
+  },
+  "monthly": {
+    "message": "月付",
+    "description": "月付計劃"
+  },
+  "quarterly": {
+    "message": "季付",
+    "description": "季付計劃"
+  },
+  "yearly": {
+    "message": "年付",
+    "description": "年付計劃"
+  },
+  "perMonth": {
+    "message": "/月",
+    "description": "每月後綴"
+  },
+  "billedMonthly": {
+    "message": "$6.99/月",
+    "description": "按月計費文字"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/季",
+    "description": "按季度計費文字"
+  },
+  "billedYearly": {
+    "message": "$36.99/年",
+    "description": "按年計費文字"
+  },
+  "getLicenseButton": {
+    "message": "獲取授權",
+    "description": "獲取授權按鈕文字"
+  },
+  "securePayment": {
+    "message": "我們使用 Gumroad™️ 處理購買並且不會儲存您的卡片詳情。",
+    "description": "安全支付訊息"
+  },
+  "howToGetStarted": {
+    "message": "如何開始使用？",
+    "description": "如何開始使用問題"
+  },
+  "getStartedStep1": {
+    "message": "1. 安裝擴充功能。",
+    "description": "開始使用步驟 1"
+  },
+  "getStartedStep2": {
+    "message": "2. 訪問任何 Discord 頻道頁面。",
+    "description": "開始使用步驟 2"
+  },
+  "getStartedStep3": {
+    "message": "3. 點擊擴充功能圖示，選擇您要匯出的開始和結束日期，然後點擊「匯出」。",
+    "description": "開始使用步驟 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "免費版和專業版有什麼區別？",
+    "description": "免費版和專業版區別問題"
+  },
+  "freeLimitExplanation": {
+    "message": "• 免費版一次只能匯出最多 200 條聊天記錄。",
+    "description": "免費版限制說明"
+  },
+  "proLimitExplanation": {
+    "message": "• 授權持有者可以一次匯出無限量的聊天記錄。",
+    "description": "專業版限制說明"
+  },
+  "credentialsQuestion": {
+    "message": "我需要分享我的社交媒體憑證嗎？",
+    "description": "憑證問題"
+  },
+  "credentialsAnswer": {
+    "message": "不，使用我們的工具不需要分享您的社交媒體登入資訊。",
+    "description": "憑證回答"
+  },
+  "howToUseLicense": {
+    "message": "如何使用我的授權金鑰？",
+    "description": "如何使用授權問題"
+  },
+  "licenseUsageInstructions": {
+    "message": "在您的付款信箱中找到授權金鑰。轉到授權頁面，貼上授權金鑰，然後點擊「啟用」按鈕。然後，返回首頁並匯出您的聊天記錄。",
+    "description": "授權使用說明"
+  },
+  "upgradePromotion": {
+    "message": "想要匯出無限聊天記錄？今天就升級到專業版！",
+    "description": "升級促銷文字"
+  },
+  "upgradeNow": {
+    "message": "立即升級",
+    "description": "立即升級按鈕文字"
+  },
+  "poweredBy": {
+    "message": "由 DiscordKit 提供支援",
+    "description": "頁腳文字"
+  },
+  "activateSuccess": {
+    "message": "恭喜，您的授權啟用成功。",
+    "description": "授權啟用成功訊息"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/月",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/季",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/年",
+    "description": "Yearly price display"
+  }
+}

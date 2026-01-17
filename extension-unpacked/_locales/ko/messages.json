@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Discord 채팅 기록 및 로그를 CSV, HTML, JSON으로 내보냅니다. 모든 비디오, 이미지 및 첨부 파일에 대한 링크가 포함되어 있습니다.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "홈",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "라이선스",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "도움말",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "이런, 이것은 디스코드 채널 페이지가 아닙니다. 내보내고 싶은 디스코드 채널 페이지를 열고 다시 시도해 주세요.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "시간 범위",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "시작 날짜",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "종료 날짜",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "파일 형식",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "텍스트",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML 다크",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML 라이트",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "내보내기",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "무료로 최대 200개의 메시지.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "라이선스 받기",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "무제한 내보내기를 위해.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "라이선스 키",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "활성화",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "변경",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "오늘 50% 할인 혜택을 누리세요!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "무료",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "내보낸 채팅 로그 수",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "무제한",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "채널에서 채팅 로그 내보내기",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML로 저장",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "지속적인 무료 업데이트",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "월간",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "분기별",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "연간",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/월",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99/월",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3개월",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99/년",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "라이선스 받기",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "구매 처리를 위해 Gumroad™️를 사용하며 카드 정보를 보관하지 않습니다.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "어떻게 시작하나요?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. 확장 프로그램을 설치하세요.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. 디스코드 채널 페이지에 접속하세요.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. 확장 프로그램 아이콘을 클릭하고, 내보내고 싶은 시작 및 종료 날짜를 선택한 다음 \"내보내기\"를 클릭하세요.",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "무료와 프로의 차이점은 무엇인가요?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• 무료는 한 번에 최대 200개의 채팅 로그만 내보낼 수 있습니다.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• 라이선스 소지자는 한 번에 무제한 채팅 로그를 내보낼 수 있습니다.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "소셜 미디어 자격 증명을 공유해야 하나요?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "아니요, 저희 도구를 사용하기 위해 소셜 미디어 로그인 정보를 공유할 필요가 없습니다.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "라이선스 키를 어떻게 사용하나요?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "결제 이메일 받은편지함에서 라이선스 키를 찾으세요. 라이선스 페이지로 이동하여 라이선스 키를 붙여넣고 '활성화' 버튼을 클릭하세요. 그런 다음 홈 페이지로 돌아가서 채팅을 내보내세요",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "무제한 채팅 로그를 내보내고 싶으신가요? 오늘 프로 버전으로 업그레이드하세요!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "지금 업그레이드",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "DiscordKit 제공",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "축하합니다, 라이선스가 성공적으로 활성화되었습니다.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/월",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/분기",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/년",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "디스코드 열기",
+    "description": "Link text to open Discord"
+  }
+}

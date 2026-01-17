@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Export Discord chat history & logs to CSV, HTML, and JSON. Includes links to all videos, images, and attachments.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "الرئيسية",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "الترخيص",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "المساعدة",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "عذراً، هذه ليست صفحة قناة ديسكورد، يرجى فتح صفحة قناة ديسكورد التي ترغب في تصديرها والمحاولة مرة أخرى.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "النطاق الزمني",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "تاريخ البدء",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "تاريخ الانتهاء",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "تنسيق الملف",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "نص",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML داكن",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML فاتح",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "تصدير",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "حتى 200 رسالة مجاناً.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "الحصول على ترخيص",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "للتصدير غير المحدود.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "مفتاح الترخيص",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "تفعيل",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "تغيير",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "استمتع بخصم 50% اليوم!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "مجاني",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "عدد سجلات المحادثات المصدرة",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "غير محدود",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "تصدير سجلات المحادثات من القنوات",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "حفظ بتنسيق CSV/TXT/JSON/HTML",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "تحديثات مجانية مستمرة",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "شهري",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "ربع سنوي",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "سنوي",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/شهر",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99/شهر",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3أشهر",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99/سنة",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "الحصول على ترخيص",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "نستخدم Gumroad™️ لمعالجة المشتريات ولا نحتفظ بتفاصيل بطاقتك.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "كيف تبدأ؟",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. قم بتثبيت الإضافة.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. انتقل إلى أي صفحة قناة ديسكورد.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. انقر على أيقونة الإضافة، حدد تواريخ البدء والانتهاء التي تريد تصديرها، ثم انقر على \"تصدير\".",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "ما هي الاختلافات بين النسخة المجانية والاحترافية؟",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• يمكن للنسخة المجانية تصدير ما يصل إلى 200 سجل محادثة في المرة الواحدة.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• يمكن لحاملي الترخيص تصدير عدد غير محدود من سجلات المحادثات في المرة الواحدة.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "هل أحتاج إلى مشاركة بيانات اعتماد وسائل التواصل الاجتماعي الخاصة بي؟",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "لا، لا يلزم مشاركة معلومات تسجيل الدخول إلى وسائل التواصل الاجتماعي الخاصة بك لاستخدام أدواتنا.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "كيف أستخدم مفتاح الترخيص الخاص بي؟",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "ابحث عن مفتاح الترخيص الخاص بك في بريد الدفع الوارد. انتقل إلى صفحة الترخيص، والصق مفتاح الترخيص، وانقر على زر 'تفعيل'. ثم، عد إلى الصفحة الرئيسية وقم بتصدير محادثاتك",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "هل تريد تصدير سجلات محادثات غير محدودة؟ قم بالترقية إلى النسخة الاحترافية اليوم!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "الترقية الآن",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "مدعوم بواسطة DiscordKit",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "تهانينا، تم تفعيل الترخيص الخاص بك بنجاح.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/شهر",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/ربع سنوي",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/سنوي",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "فتح ديسكورد",
+    "description": "Link text to open Discord"
+  }
+}

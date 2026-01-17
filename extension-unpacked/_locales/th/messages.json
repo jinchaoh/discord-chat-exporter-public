@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "ชื่อของส่วนขยาย"
+  },
+  "appDesc": {
+    "message": "ส่งออกประวัติการแชทและบันทึกของ Discord เป็น CSV, HTML และ JSON รวมลิงก์ไปยังวิดีโอ รูปภาพ และไฟล์แนบทั้งหมด",
+    "description": "คำอธิบายของส่วนขยาย"
+  },
+  "home": {
+    "message": "หน้าหลัก",
+    "description": "รายการเมนูหน้าหลัก"
+  },
+  "license": {
+    "message": "ใบอนุญาต",
+    "description": "รายการเมนูใบอนุญาต"
+  },
+  "help": {
+    "message": "ช่วยเหลือ",
+    "description": "รายการเมนูช่วยเหลือ"
+  },
+  "notDiscordPage": {
+    "message": "อุ๊ปส์ นี่ไม่ใช่หน้าช่อง Discord โปรดเปิดหน้าช่อง Discord ที่คุณต้องการส่งออกและลองอีกครั้ง",
+    "description": "ข้อความเตือนเมื่อไม่ได้อยู่ในหน้า Discord"
+  },
+  "timeRange": {
+    "message": "ช่วงเวลา",
+    "description": "ป้ายกำกับช่วงเวลา"
+  },
+  "startDate": {
+    "message": "วันที่เริ่มต้น",
+    "description": "ตัวอย่างวันที่เริ่มต้น"
+  },
+  "endDate": {
+    "message": "วันที่สิ้นสุด",
+    "description": "ตัวอย่างวันที่สิ้นสุด"
+  },
+  "fileFormat": {
+    "message": "รูปแบบไฟล์",
+    "description": "ป้ายกำกับรูปแบบไฟล์"
+  },
+  "text": {
+    "message": "ข้อความ",
+    "description": "ตัวเลือกรูปแบบข้อความ"
+  },
+  "htmlDark": {
+    "message": "HTML แบบมืด",
+    "description": "ตัวเลือกรูปแบบ HTML แบบมืด"
+  },
+  "htmlLight": {
+    "message": "HTML แบบสว่าง",
+    "description": "ตัวเลือกรูปแบบ HTML แบบสว่าง"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "ตัวเลือกรูปแบบ CSV"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "ตัวเลือกรูปแบบ JSON"
+  },
+  "export": {
+    "message": "ส่งออก",
+    "description": "ข้อความปุ่มส่งออก"
+  },
+  "freeLimitMessage": {
+    "message": "ส่งออกได้ถึง 200 ข้อความฟรี",
+    "description": "ข้อความขีดจำกัดฟรี"
+  },
+  "getLicense": {
+    "message": "รับใบอนุญาต",
+    "description": "ข้อความลิงก์รับใบอนุญาต"
+  },
+  "forUnlimitedExports": {
+    "message": "สำหรับการส่งออกไม่จำกัด",
+    "description": "ข้อความการส่งออกไม่จำกัด"
+  },
+  "licenseKey": {
+    "message": "คีย์ใบอนุญาต",
+    "description": "ตัวอย่างการป้อนคีย์ใบอนุญาต"
+  },
+  "activate": {
+    "message": "เปิดใช้งาน",
+    "description": "ข้อความปุ่มเปิดใช้งาน"
+  },
+  "change": {
+    "message": "เปลี่ยน",
+    "description": "ข้อความปุ่มเปลี่ยน"
+  },
+  "enjoyDiscount": {
+    "message": "รับส่วนลด 50% วันนี้!",
+    "description": "ข้อความส่วนลด"
+  },
+  "free": {
+    "message": "ฟรี",
+    "description": "ป้ายกำกับแผนฟรี"
+  },
+  "numberOfExportedLogs": {
+    "message": "จำนวนบันทึกแชทที่ส่งออก",
+    "description": "ป้ายกำกับจำนวนบันทึกที่ส่งออก"
+  },
+  "unlimited": {
+    "message": "ไม่จำกัด",
+    "description": "ป้ายกำกับไม่จำกัด"
+  },
+  "exportFromChannels": {
+    "message": "ส่งออกบันทึกแชทจากช่อง",
+    "description": "คุณสมบัติการส่งออกจากช่อง"
+  },
+  "saveAsFormats": {
+    "message": "บันทึกเป็น CSV/TXT/JSON/HTML",
+    "description": "คุณสมบัติรูปแบบการบันทึก"
+  },
+  "continuedUpdates": {
+    "message": "อัปเดตฟรีอย่างต่อเนื่อง",
+    "description": "คุณสมบัติการอัปเดตต่อเนื่อง"
+  },
+  "monthly": {
+    "message": "รายเดือน",
+    "description": "แผนรายเดือน"
+  },
+  "quarterly": {
+    "message": "รายไตรมาส",
+    "description": "แผนรายไตรมาส"
+  },
+  "yearly": {
+    "message": "รายปี",
+    "description": "แผนรายปี"
+  },
+  "perMonth": {
+    "message": "/เดือน",
+    "description": "คำต่อท้ายต่อเดือน"
+  },
+  "billedMonthly": {
+    "message": "$6.99 เรียกเก็บเงิน 1 เดือน",
+    "description": "ข้อความการเรียกเก็บเงินรายเดือน"
+  },
+  "billedQuarterly": {
+    "message": "$15.99 เรียกเก็บเงิน 3 เดือน",
+    "description": "ข้อความการเรียกเก็บเงินรายไตรมาส"
+  },
+  "billedYearly": {
+    "message": "$36.99 เรียกเก็บเงิน 12 เดือน",
+    "description": "ข้อความการเรียกเก็บเงินรายปี"
+  },
+  "getLicenseButton": {
+    "message": "รับใบอนุญาต",
+    "description": "ข้อความปุ่มรับใบอนุญาต"
+  },
+  "securePayment": {
+    "message": "เราใช้ Gumroad™️ ในการประมวลผลการซื้อและไม่เก็บรายละเอียดบัตรของคุณ",
+    "description": "ข้อความการชำระเงินที่ปลอดภัย"
+  },
+  "howToGetStarted": {
+    "message": "เริ่มต้นอย่างไร?",
+    "description": "คำถามวิธีเริ่มต้น"
+  },
+  "getStartedStep1": {
+    "message": "1. ติดตั้งส่วนขยาย",
+    "description": "ขั้นตอนที่ 1 ในการเริ่มต้น"
+  },
+  "getStartedStep2": {
+    "message": "2. เข้าถึงหน้าช่อง Discord ใดก็ได้",
+    "description": "ขั้นตอนที่ 2 ในการเริ่มต้น"
+  },
+  "getStartedStep3": {
+    "message": "3. คลิกที่ไอคอนส่วนขยาย เลือกวันที่เริ่มต้นและวันที่สิ้นสุดที่คุณต้องการส่งออก แล้วคลิก \"ส่งออก\"",
+    "description": "ขั้นตอนที่ 3 ในการเริ่มต้น"
+  },
+  "differencesFreeAndPro": {
+    "message": "อะไรคือความแตกต่างระหว่างฟรีและโปร?",
+    "description": "คำถามความแตกต่างระหว่างฟรีและโปร"
+  },
+  "freeLimitExplanation": {
+    "message": "• เวอร์ชันฟรีสามารถส่งออกได้เพียง 200 บันทึกแชทในครั้งเดียว",
+    "description": "คำอธิบายขีดจำกัดฟรี"
+  },
+  "proLimitExplanation": {
+    "message": "• ผู้ถือใบอนุญาตสามารถส่งออกบันทึกแชทไม่จำกัดในครั้งเดียว",
+    "description": "คำอธิบายขีดจำกัดโปร"
+  },
+  "credentialsQuestion": {
+    "message": "ฉันจำเป็นต้องแชร์ข้อมูลประจำตัวโซเชียลมีเดียของฉันหรือไม่?",
+    "description": "คำถามเกี่ยวกับข้อมูลประจำตัว"
+  },
+  "credentialsAnswer": {
+    "message": "ไม่ การแชร์ข้อมูลการเข้าสู่ระบบโซเชียลมีเดียของคุณไม่จำเป็นในการใช้เครื่องมือของเรา",
+    "description": "คำตอบเกี่ยวกับข้อมูลประจำตัว"
+  },
+  "howToUseLicense": {
+    "message": "วิธีใช้คีย์ใบอนุญาตของฉัน?",
+    "description": "คำถามวิธีใช้ใบอนุญาต"
+  },
+  "licenseUsageInstructions": {
+    "message": "ค้นหาคีย์ใบอนุญาตของคุณในกล่องจดหมายอีเมลการชำระเงิน ไปที่หน้าใบอนุญาต วางคีย์ใบอนุญาต และคลิกปุ่ม 'เปิดใช้งาน' จากนั้นกลับไปที่หน้าหลักและส่งออกแชทของคุณ",
+    "description": "คำแนะนำการใช้ใบอนุญาต"
+  },
+  "upgradePromotion": {
+    "message": "ต้องการส่งออกบันทึกแชทไม่จำกัด? อัปเกรดเป็นเวอร์ชันโปรวันนี้!",
+    "description": "ข้อความโปรโมชันการอัปเกรด"
+  },
+  "upgradeNow": {
+    "message": "อัปเกรดเดี๋ยวนี้",
+    "description": "ข้อความปุ่มอัปเกรดเดี๋ยวนี้"
+  },
+  "poweredBy": {
+    "message": "ขับเคลื่อนโดย DiscordKit",
+    "description": "ข้อความส่วนท้ายขับเคลื่อนโดย"
+  },
+  "activateSuccess": {
+    "message": "ยินดีด้วย ใบอนุญาตของคุณเปิดใช้งานสำเร็จแล้ว",
+    "description": "ข้อความความสำเร็จในการเปิดใช้งานใบอนุญาต"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/เดือน",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/ไตรมาส",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/ปี",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "เปิด Discord",
+    "description": "Link text to open Discord"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "The name of the extension"
+  },
+  "appDesc": {
+    "message": "Экспорт истории чатов и журналов Discord в CSV, HTML и JSON. Включает ссылки на все видео, изображения и вложения.",
+    "description": "The description of the extension"
+  },
+  "home": {
+    "message": "Главная",
+    "description": "Home menu item"
+  },
+  "license": {
+    "message": "Лицензия",
+    "description": "License menu item"
+  },
+  "help": {
+    "message": "Помощь",
+    "description": "Help menu item"
+  },
+  "notDiscordPage": {
+    "message": "Упс, это не страница канала Discord, пожалуйста, откройте страницу канала Discord, которую вы хотите экспортировать, и повторите попытку.",
+    "description": "Warning message when not on Discord page"
+  },
+  "timeRange": {
+    "message": "Временной диапазон",
+    "description": "Time range label"
+  },
+  "startDate": {
+    "message": "Дата начала",
+    "description": "Start date placeholder"
+  },
+  "endDate": {
+    "message": "Дата окончания",
+    "description": "End date placeholder"
+  },
+  "fileFormat": {
+    "message": "Формат файла",
+    "description": "File format label"
+  },
+  "text": {
+    "message": "Текст",
+    "description": "Text format option"
+  },
+  "htmlDark": {
+    "message": "HTML темный",
+    "description": "HTML Dark format option"
+  },
+  "htmlLight": {
+    "message": "HTML светлый",
+    "description": "HTML Light format option"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV format option"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON format option"
+  },
+  "export": {
+    "message": "Экспорт",
+    "description": "Export button text"
+  },
+  "freeLimitMessage": {
+    "message": "До 200 сообщений бесплатно.",
+    "description": "Free limit message"
+  },
+  "getLicense": {
+    "message": "Получить лицензию",
+    "description": "Get license link text"
+  },
+  "forUnlimitedExports": {
+    "message": "для неограниченного экспорта.",
+    "description": "Unlimited exports message"
+  },
+  "licenseKey": {
+    "message": "Лицензионный ключ",
+    "description": "License key input placeholder"
+  },
+  "activate": {
+    "message": "Активировать",
+    "description": "Activate button text"
+  },
+  "change": {
+    "message": "Изменить",
+    "description": "Change button text"
+  },
+  "enjoyDiscount": {
+    "message": "Воспользуйтесь скидкой 50% сегодня!",
+    "description": "Discount message"
+  },
+  "free": {
+    "message": "Бесплатно",
+    "description": "Free plan label"
+  },
+  "numberOfExportedLogs": {
+    "message": "Количество экспортированных логов чата",
+    "description": "Number of exported logs label"
+  },
+  "unlimited": {
+    "message": "Неограниченно",
+    "description": "Unlimited label"
+  },
+  "exportFromChannels": {
+    "message": "Экспорт логов чата из каналов",
+    "description": "Export from channels feature"
+  },
+  "saveAsFormats": {
+    "message": "Сохранить как CSV/TXT/JSON/HTML",
+    "description": "Save as formats feature"
+  },
+  "continuedUpdates": {
+    "message": "Постоянные бесплатные обновления",
+    "description": "Continued updates feature"
+  },
+  "monthly": {
+    "message": "Ежемесячно",
+    "description": "Monthly plan"
+  },
+  "quarterly": {
+    "message": "Ежеквартально",
+    "description": "Quarterly plan"
+  },
+  "yearly": {
+    "message": "Ежегодно",
+    "description": "Yearly plan"
+  },
+  "perMonth": {
+    "message": "/мес",
+    "description": "Per month suffix"
+  },
+  "billedMonthly": {
+    "message": "$6.99/мес",
+    "description": "Billed monthly text"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3мес",
+    "description": "Billed quarterly text"
+  },
+  "billedYearly": {
+    "message": "$36.99/год",
+    "description": "Billed yearly text"
+  },
+  "getLicenseButton": {
+    "message": "Получить лицензию",
+    "description": "Get license button text"
+  },
+  "securePayment": {
+    "message": "Мы используем Gumroad™️ для обработки покупок и не храним данные вашей карты.",
+    "description": "Secure payment message"
+  },
+  "howToGetStarted": {
+    "message": "Как начать?",
+    "description": "How to get started question"
+  },
+  "getStartedStep1": {
+    "message": "1. Установите расширение.",
+    "description": "Get started step 1"
+  },
+  "getStartedStep2": {
+    "message": "2. Перейдите на любую страницу канала Discord.",
+    "description": "Get started step 2"
+  },
+  "getStartedStep3": {
+    "message": "3. Нажмите на значок расширения, выберите даты начала и окончания, которые вы хотите экспортировать, а затем нажмите \"Экспорт\".",
+    "description": "Get started step 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "В чем разница между бесплатной и Pro версией?",
+    "description": "Differences between Free and Pro question"
+  },
+  "freeLimitExplanation": {
+    "message": "• Бесплатная версия может экспортировать только до 200 логов чата за раз.",
+    "description": "Free limit explanation"
+  },
+  "proLimitExplanation": {
+    "message": "• Владельцы лицензии могут экспортировать неограниченное количество логов чата за раз.",
+    "description": "Pro limit explanation"
+  },
+  "credentialsQuestion": {
+    "message": "Нужно ли мне делиться своими учетными данными социальных сетей?",
+    "description": "Credentials question"
+  },
+  "credentialsAnswer": {
+    "message": "Нет, для использования наших инструментов не требуется делиться информацией для входа в социальные сети.",
+    "description": "Credentials answer"
+  },
+  "howToUseLicense": {
+    "message": "Как использовать мой лицензионный ключ?",
+    "description": "How to use license question"
+  },
+  "licenseUsageInstructions": {
+    "message": "Найдите свой лицензионный ключ в почтовом ящике с письмом об оплате. Перейдите на страницу Лицензия, вставьте лицензионный ключ и нажмите кнопку 'Активировать'. Затем вернитесь на Главную страницу и экспортируйте свои чаты",
+    "description": "License usage instructions"
+  },
+  "upgradePromotion": {
+    "message": "Хотите экспортировать неограниченное количество логов чата? Обновитесь до Pro версии сегодня!",
+    "description": "Upgrade promotion text"
+  },
+  "upgradeNow": {
+    "message": "Обновить сейчас",
+    "description": "Upgrade now button text"
+  },
+  "poweredBy": {
+    "message": "Работает на DiscordKit",
+    "description": "Powered by footer text"
+  },
+  "activateSuccess": {
+    "message": "Поздравляем, ваша лицензия успешно активирована.",
+    "description": "License activation success message"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/месяц",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/квартал",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/год",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Открыть Discord",
+    "description": "Link text to open Discord"
+  }
+}

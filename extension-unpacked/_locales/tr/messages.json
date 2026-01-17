@@ -1,0 +1,230 @@
+{
+  "appName": {
+    "message": "Discord Chat Exporter - DiscordKit",
+    "description": "Uzantının adı"
+  },
+  "appDesc": {
+    "message": "Discord sohbet geçmişini ve günlüklerini CSV, HTML ve JSON'a aktarın. Tüm videolara, resimlere ve eklere bağlantılar içerir.",
+    "description": "Uzantının açıklaması"
+  },
+  "home": {
+    "message": "Ana Sayfa",
+    "description": "Ana Sayfa menü öğesi"
+  },
+  "license": {
+    "message": "Lisans",
+    "description": "Lisans menü öğesi"
+  },
+  "help": {
+    "message": "Yardım",
+    "description": "Yardım menü öğesi"
+  },
+  "notDiscordPage": {
+    "message": "Ups, bu bir Discord kanal sayfası değil, lütfen dışa aktarmak istediğiniz Discord kanal sayfasını açın ve tekrar deneyin.",
+    "description": "Discord sayfasında olmadığında uyarı mesajı"
+  },
+  "timeRange": {
+    "message": "Zaman Aralığı",
+    "description": "Zaman aralığı etiketi"
+  },
+  "startDate": {
+    "message": "Başlangıç tarihi",
+    "description": "Başlangıç tarihi yer tutucusu"
+  },
+  "endDate": {
+    "message": "Bitiş tarihi",
+    "description": "Bitiş tarihi yer tutucusu"
+  },
+  "fileFormat": {
+    "message": "Dosya Formatı",
+    "description": "Dosya formatı etiketi"
+  },
+  "text": {
+    "message": "Metin",
+    "description": "Metin formatı seçeneği"
+  },
+  "htmlDark": {
+    "message": "HTML Karanlık",
+    "description": "HTML Karanlık formatı seçeneği"
+  },
+  "htmlLight": {
+    "message": "HTML Aydınlık",
+    "description": "HTML Aydınlık formatı seçeneği"
+  },
+  "csv": {
+    "message": "CSV",
+    "description": "CSV formatı seçeneği"
+  },
+  "json": {
+    "message": "JSON",
+    "description": "JSON formatı seçeneği"
+  },
+  "export": {
+    "message": "Dışa Aktar",
+    "description": "Dışa Aktar düğmesi metni"
+  },
+  "freeLimitMessage": {
+    "message": "Ücretsiz olarak 200 mesaja kadar.",
+    "description": "Ücretsiz limit mesajı"
+  },
+  "getLicense": {
+    "message": "Lisans alın",
+    "description": "Lisans al bağlantı metni"
+  },
+  "forUnlimitedExports": {
+    "message": "sınırsız dışa aktarım için.",
+    "description": "Sınırsız dışa aktarım mesajı"
+  },
+  "licenseKey": {
+    "message": "Lisans Anahtarı",
+    "description": "Lisans anahtarı giriş yer tutucusu"
+  },
+  "activate": {
+    "message": "Etkinleştir",
+    "description": "Etkinleştir düğmesi metni"
+  },
+  "change": {
+    "message": "Değiştir",
+    "description": "Değiştir düğmesi metni"
+  },
+  "enjoyDiscount": {
+    "message": "Bugün %50 İNDİRİMDEN yararlanın!",
+    "description": "İndirim mesajı"
+  },
+  "free": {
+    "message": "Ücretsiz",
+    "description": "Ücretsiz plan etiketi"
+  },
+  "numberOfExportedLogs": {
+    "message": "Dışa aktarılan sohbet günlüğü sayısı",
+    "description": "Dışa aktarılan günlük sayısı etiketi"
+  },
+  "unlimited": {
+    "message": "Sınırsız",
+    "description": "Sınırsız etiketi"
+  },
+  "exportFromChannels": {
+    "message": "Kanallardan sohbet günlüklerini dışa aktarın",
+    "description": "Kanallardan dışa aktarma özelliği"
+  },
+  "saveAsFormats": {
+    "message": "CSV/TXT/JSON/HTML olarak kaydedin",
+    "description": "Format olarak kaydetme özelliği"
+  },
+  "continuedUpdates": {
+    "message": "Sürekli ücretsiz güncellemeler",
+    "description": "Sürekli güncellemeler özelliği"
+  },
+  "monthly": {
+    "message": "Aylık",
+    "description": "Aylık plan"
+  },
+  "quarterly": {
+    "message": "Üç Aylık",
+    "description": "Üç aylık plan"
+  },
+  "yearly": {
+    "message": "Yıllık",
+    "description": "Yıllık plan"
+  },
+  "perMonth": {
+    "message": "/ay",
+    "description": "Ay başına son ek"
+  },
+  "billedMonthly": {
+    "message": "$6.99/ay",
+    "description": "Aylık faturalandırma metni"
+  },
+  "billedQuarterly": {
+    "message": "$15.99/3ay",
+    "description": "Üç aylık faturalandırma metni"
+  },
+  "billedYearly": {
+    "message": "$36.99/yıl",
+    "description": "Yıllık faturalandırma metni"
+  },
+  "getLicenseButton": {
+    "message": "Lisans Al",
+    "description": "Lisans Al düğmesi metni"
+  },
+  "securePayment": {
+    "message": "Satın alımları işlemek için Gumroad™️ kullanıyoruz ve kart bilgilerinizi saklamıyoruz.",
+    "description": "Güvenli ödeme mesajı"
+  },
+  "howToGetStarted": {
+    "message": "Nasıl başlanır?",
+    "description": "Nasıl başlanır sorusu"
+  },
+  "getStartedStep1": {
+    "message": "1. Uzantıyı yükleyin.",
+    "description": "Başlangıç adımı 1"
+  },
+  "getStartedStep2": {
+    "message": "2. Herhangi bir Discord kanal sayfasına erişin.",
+    "description": "Başlangıç adımı 2"
+  },
+  "getStartedStep3": {
+    "message": "3. Uzantı simgesine tıklayın, dışa aktarmak istediğiniz başlangıç ve bitiş tarihlerini seçin ve ardından \"Dışa Aktar\" düğmesine tıklayın.",
+    "description": "Başlangıç adımı 3"
+  },
+  "differencesFreeAndPro": {
+    "message": "Ücretsiz ve Pro arasındaki farklar nelerdir?",
+    "description": "Ücretsiz ve Pro arasındaki farklar sorusu"
+  },
+  "freeLimitExplanation": {
+    "message": "• Ücretsiz sürüm bir kerede yalnızca 200 sohbet günlüğüne kadar dışa aktarabilir.",
+    "description": "Ücretsiz limit açıklaması"
+  },
+  "proLimitExplanation": {
+    "message": "• Lisans sahipleri bir kerede sınırsız sohbet günlüğü dışa aktarabilir.",
+    "description": "Pro limit açıklaması"
+  },
+  "credentialsQuestion": {
+    "message": "Sosyal Medya kimlik bilgilerimi paylaşmam gerekiyor mu?",
+    "description": "Kimlik bilgileri sorusu"
+  },
+  "credentialsAnswer": {
+    "message": "Hayır, araçlarımızı kullanmak için sosyal medya giriş bilgilerinizi paylaşmanız gerekmiyor.",
+    "description": "Kimlik bilgileri cevabı"
+  },
+  "howToUseLicense": {
+    "message": "Lisans anahtarımı nasıl kullanabilirim?",
+    "description": "Lisans nasıl kullanılır sorusu"
+  },
+  "licenseUsageInstructions": {
+    "message": "Lisans anahtarınızı ödeme e-posta gelen kutunuzda bulun. Lisans sayfasına gidin, lisans anahtarını yapıştırın ve 'Etkinleştir' düğmesine tıklayın. Ardından Ana Sayfa'ya dönün ve sohbetlerinizi dışa aktarın",
+    "description": "Lisans kullanım talimatları"
+  },
+  "upgradePromotion": {
+    "message": "Sınırsız sohbet günlüğü dışa aktarmak ister misiniz? Bugün Pro sürümüne yükseltin!",
+    "description": "Yükseltme promosyon metni"
+  },
+  "upgradeNow": {
+    "message": "Şimdi Yükselt",
+    "description": "Şimdi yükselt düğmesi metni"
+  },
+  "poweredBy": {
+    "message": "DiscordKit tarafından desteklenmektedir",
+    "description": "Tarafından desteklenmektedir alt bilgi metni"
+  },
+  "activateSuccess": {
+    "message": "Tebrikler, lisansınız başarıyla etkinleştirildi.",
+    "description": "Lisans etkinleştirme başarı mesajı"
+  },
+  "monthlyPrice": {
+    "message": "$14.99/ay",
+    "description": "Monthly price display"
+  },
+  "quarterlyPrice": {
+    "message": "$33.99/üç aylık",
+    "description": "Quarterly price display"
+  },
+  "yearlyPrice": {
+    "message": "$74.99/yıllık",
+    "description": "Yearly price display"
+  },
+  "openDiscord": {
+    "message": "Discord'u Aç",
+    "description": "Link text to open Discord"
+  }
+}
